@@ -392,8 +392,8 @@ export function LobbyPage() {
 
       <footer className="border-t border-border bg-bg-soft/50">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-4 py-6 text-xs text-muted sm:flex-row sm:px-6">
-          <p>Mini Games Collection · 开源 HTML5 小游戏合集</p>
-          <p className="flex items-center gap-1.5">基于 React · Phaser · Vite 构建，完全静态部署</p>
+          <p>老壳子小游戏 Copyright © 2019-2026</p>
+          <p className="flex items-center gap-1.5">友情链接：<a href="https://www.game1319.com">老壳子游戏网</a></p>
         </div>
       </footer>
     </div>
