@@ -97,10 +97,10 @@ export function NavBar({
               <IconLogo className="h-8 w-8" />
               <span className="leading-tight">
                 <span className="block text-[15px] font-bold tracking-tight text-fg">
-                  Mini Games
+                  老壳子小游戏
                 </span>
                 <span className="block text-[10px] font-medium uppercase tracking-[0.18em] text-muted">
-                  Collection
+                  随时，随地打开就玩
                 </span>
               </span>
             </Link>
